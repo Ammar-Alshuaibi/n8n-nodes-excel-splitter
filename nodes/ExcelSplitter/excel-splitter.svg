@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="excelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#217346;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#185C37;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Main document -->
+  <rect x="8" y="4" width="32" height="40" rx="3" ry="3" fill="url(#excelGrad)"/>
+  <!-- Corner fold -->
+  <path d="M32 4 L40 12 L32 12 Z" fill="#0D3E23"/>
+  <!-- Excel X -->
+  <path d="M16 16 L22 24 L16 32" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 16 L22 24 L28 32" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Split arrows -->
+  <path d="M42 20 L46 24 L42 28" stroke="#217346" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2 20 L6 24 L2 28" stroke="#217346" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(180 4 24)"/>
+</svg>
